@@ -132,3 +132,39 @@
 > **ACTIVITY:** In the My Favourite Composer project, use DTOs generated automatically with ModelMapper for all information transfers with the view (when displaying composers or pieces, when editing, etc.).
 
 ## 6.5 Another Important JPA Concepts
+> **ACTIVITY 1:** In ***MyFavouriteComposer***, perform a search of all composers using pagination. Try a variable page size that can be entered by the user in the view. 
+>
+> Then create a view to see the different pages. It is like when you search for products on a shopping website and it shows the first 10 results and you can change the page.
+>
+> * The user determines the page size.
+> * A view corresponding to the page is displayed.
+> * The user can switch between different pages. Add links such as 1, 2… Last. For simplicity, add as many links as there are pages.
+> * The user can change the page size at any time (which would restart the search).
+
+> **ACTIVITY 2:** Let us go back to the database we built in activity 1 of section 3. To remind you, the statement was the following:
+>
+> * We want a database in which students (id, name, email, date of birth, address, phones), teachers (same attributes as students plus department, category [PERMANENT, TEMPORARY]) and subjects (id, name, description) are registered.
+>
+>   * A student can take many subjects and a subject can have many students.
+>   * A teacher can teach many subjects, but a subject can only be taught by one teacher.
+>
+>  As you can see, both teacher and student share the attributes `id`, `name`, `email`, `date of birth`, `address`, and `phones`. We are going to add to the student the attribute `promotion`, which reflects the year in which they enrolled at the institution. We will determine an inheritance relationship in which `individual` will be the abstract parent class of `student` and `teacher`.
+>
+> - Design the inheritance using the SINGLE_TABLE strategy.
+> - Design the inheritance using the JOINED strategy.
+>
+>   Compare the results obtained.
+
+> **ACTIVITY 3:** Search for information about the following annotations:
+>
+> * `@Transactional`
+> * `@IdClass`
+> * `@NaturalId`
+> * `@Transient`
+> * `@Enumerated`
+> * `@Temporal`
+> * `@MapsId`
+>
+> Accompany each annotation with a simple example.
+
+> **ACTIVITY 4:** Improve My Favourite Composer to include advanced JPA concepts. For example, `@Enumerated` for enumerations and `@Temporal`.

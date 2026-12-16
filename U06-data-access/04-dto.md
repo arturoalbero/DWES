@@ -72,7 +72,7 @@ public class ModelMapperConfig{
 @Getter @Setter
 public class EmpleadoDTO{
     private Long id;
-    private String nomnre;
+    private String nombre;
     private String departamentoNombre;
 }
 ```
